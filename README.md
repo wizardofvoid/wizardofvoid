@@ -1,4 +1,4 @@
-# Hi, I'm Ayush 👋
+# Hi, I'm Ayush
 
 Final-year CS student at VIT Vellore with hands-on experience building AI-integrated applications — RAG pipelines, LangGraph agents, NLP systems, and full-stack apps backed by SQL databases. Oracle Java certified, targeting SDE roles with strong DSA fundamentals and practical backend development experience.
 
@@ -6,7 +6,7 @@ Final-year CS student at VIT Vellore with hands-on experience building AI-integr
 
 ---
 
-## 💼 Experience
+## Experience
 
 **AI Intern — La Net Team Software Solution Pvt Ltd.** *(May–Jun 2026)*
 Architected a RAG-based chatbot from scratch with LangChain and LangGraph — full retrieval pipeline (Gemini API embeddings → Pinecone vector search → Ollama local LLM inference) over 50+ internal company documents. Designed the end-to-end ingestion and query pipeline for accurate Q&A with no external data exposure.
@@ -16,31 +16,31 @@ Cleaned and pre-processed a 4,292-video Indian Sign Language dataset (AI4Bharat)
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
-### 🔍 LangChain RAG Document Q&A System
+### LangChain RAG Document Q&A System
 Full-stack Streamlit + Python app integrating 4 AI APIs (Gemini Vision, Gemini Embeddings, Groq LLM, FAISS) — upload PDFs and query them conversationally.
 - Cut embedding generation time **~10x** with parallel `ThreadPoolExecutor` (8 workers)
 - Incremental PDF-timestamp caching — unchanged files re-index in under 5 sec
 
-### 🧠 Neuronote
+### Neuronote
 LangGraph agent with a 7-node pipeline that processes 200+ Obsidian vault notes and auto-generates `[[wiki-links]]` and `#tags`, with Groq and Gemini as swappable LLM backends.
 - Concurrent LLM calls via `asyncio.gather`
 - MD5 hash-based change detection — zero redundant LLM calls on re-run
 
-### 📄 Resume Feedback System
+### Resume Feedback System
 Explainable hiring-assist platform (Streamlit + SQLite) that parses resumes, matches skills against job descriptions, and generates AI feedback via the Gemini API with persistent evaluation history.
 - Weighted ATS scoring: TF-IDF (1,000 features) + cosine similarity — ~70% skill match, ~30% section completeness
 - 1–100% explainability scores with skill-gap visualizations
 
-### 🎓 Student Performance Predictor
+### Student Performance Predictor
 RandomForestClassifier on quiz/midterm/assignment data for pass/fail prediction.
 - **94.5% accuracy**
 - Meta's LLaMA converts model outputs into personalized, natural-language feedback reports
 
 ---
 
-## 🛠️ Skills
+## Skills
 
 **Languages:** Python, Java, C/C++, JavaScript, TypeScript, SQL
 **Frameworks & Libraries:** LangChain, LangGraph, Scikit-learn, NumPy, Pandas, Matplotlib, Seaborn, Streamlit, NLTK, Pydantic
