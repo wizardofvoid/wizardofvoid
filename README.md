@@ -1,4 +1,4 @@
-# Hi, I'm Ayush
+# Ayush Saraf
 
 Final-year CS student at VIT Vellore with hands-on experience building AI-integrated applications — RAG pipelines, LangGraph agents, NLP systems, and full-stack apps backed by SQL databases. Oracle Java certified, targeting SDE roles with strong DSA fundamentals and practical backend development experience.
 
@@ -50,6 +50,6 @@ RandomForestClassifier on quiz/midterm/assignment data for pass/fail prediction.
 
 ---
 
-## 📜 Certifications
+## Certifications
 - Oracle Certified Foundations Associate, Java (1Z0-811) — Oracle University
 - AWS Certified Solutions Architect – Associate (SAA-C03) — *in progress*
